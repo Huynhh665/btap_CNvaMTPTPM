@@ -1,0 +1,26 @@
+import { useProducts } from "../context/ProductContext";
+import ProductsList from '../components/ProductsList';
+import ProductsEditForm from '../components/ProductsEditForm';
+export default function ProductsManagement(){
+    const data= useProducts();
+    return (
+        <>
+        <h1>Quản lý sản phẩm </h1>
+        {
+            (()=>{
+                switch( data.view){
+                    case 'index':
+                        return <ProductsList/>;
+                    case 'edit':
+                        return <ProductsEditForm/>;
+                    case 'create':
+                        return <ProductsEditForm/>;
+                    default: 
+                        return <h2>Error: Unknown view </h2>;
+                }
+            })()//ham tu chay
+        }
+
+        </>
+    );
+}

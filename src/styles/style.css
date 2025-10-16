@@ -1,0 +1,54 @@
+.editForm {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+}
+
+.editForm label {
+    font-weight: bold;
+}
+
+.table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.table th, .table td {
+    border: 1px solid black;
+    padding: 9px;
+    text-align: justify;
+}
+
+.table th {
+    color:white;
+    background-color: lightblue;
+}
+.btnSave {
+    background-color: burlywood;
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-left:6px;
+}
+
+.btnCancel {
+    background-color: burlywood;
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-left:8px;
+}
+.btnCreate, .btnDelete, .btnEdit{
+    background-color: lightgray;
+    color:white;
+    padding:6px;
+    border:none;
+    border-radius:4px;
+    cursor:pointer;
+    margin-left:8px;
+}
